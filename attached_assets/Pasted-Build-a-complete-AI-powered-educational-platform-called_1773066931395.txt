@@ -1,0 +1,162 @@
+Build a complete AI-powered educational platform called "Education Tutor for Remote India" designed to help students in rural areas learn from state-board textbooks even with slow internet and limited resources.
+
+The goal is to create a low-cost AI tutoring system that can ingest large textbook PDFs and provide simple, curriculum-aligned answers quickly using context pruning and smart retrieval.
+
+The website must look modern, professional, and extremely user-friendly so that even young students can easily use it.
+
+CORE WEBSITE FEATURES
+
+Home Page
+Create a visually attractive landing page with:
+
+Project title: Education Tutor for Remote India
+
+A short explanation of how AI helps students learn from textbooks
+
+Illustrations of rural students learning with technology
+
+A “Start Learning” button
+
+Feature highlights such as:
+• Ask questions from textbooks
+• Works with slow internet
+• Simple explanations for students
+• Low-cost AI system
+
+Student Dashboard
+Create a student dashboard where users can:
+
+Upload their textbook PDFs
+
+See a list of uploaded textbooks
+
+Select a subject or book
+
+Ask questions about the textbook
+
+The dashboard should include:
+
+A clean sidebar navigation
+
+Cards showing uploaded books
+
+Progress tracking
+
+AI Question Answering Page
+Design a chat-style AI tutor interface similar to ChatGPT where:
+
+Students type questions
+
+The system finds relevant sections from textbooks
+
+AI generates simple explanations
+
+Add special features:
+
+Show which chapter the answer came from
+
+Highlight the relevant textbook section
+
+Provide a simplified explanation for better understanding
+
+Smart Learning Tools
+Add extra features to make the platform unique:
+
+• Chapter Summaries
+Automatically generate summaries of textbook chapters.
+
+• Key Points Generator
+Extract important exam points from chapters.
+
+• Quiz Generator
+Generate practice questions for students from the uploaded textbook.
+
+• Explain Like I'm 10 Mode
+Provide extremely simple explanations for difficult concepts.
+
+Teacher / Admin Panel
+Create a simple admin panel where teachers can:
+
+Upload official textbooks
+
+Manage content
+
+Monitor student questions
+
+View learning analytics
+
+AI Backend System
+Use Python with FastAPI or Flask.
+
+The backend must:
+
+Extract text from uploaded PDF textbooks
+
+Split text into chunks
+
+Create embeddings using a vector database
+
+Retrieve only the most relevant sections for each question
+
+Send minimal context to the LLM to reduce API cost (Context Pruning)
+
+Use a Retrieval-Augmented Generation (RAG) architecture.
+
+Performance Optimization
+The system must be optimized for rural environments:
+
+Minimal data usage
+
+Fast response times
+
+Lightweight UI
+
+Efficient query handling
+
+UI/UX Design
+Create a modern, beautiful interface with:
+
+Soft educational colors (blue, green, white)
+
+Clean cards and rounded components
+
+Icons for books, chat, quizzes, and AI learning
+
+Responsive design for mobile, tablet, and desktop
+
+Folder Structure
+Generate a professional project structure:
+
+/frontend
+/backend
+/templates
+/static
+/uploads
+/vector_database
+
+Deployment
+The project must run easily using:
+
+python app.py
+
+Include instructions for running the project in Replit.
+
+OUTPUT REQUIRED
+
+Generate:
+
+Complete working code
+
+Beautiful frontend UI
+
+Backend API
+
+PDF processing
+
+Vector search system
+
+AI tutor chatbot
+
+Comments explaining the code
+
+Step-by-step instructions to run the project
