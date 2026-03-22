@@ -1,0 +1,416 @@
+
+> rest-express@1.0.0 dev:client
+> vite dev --port 5000
+
+[1G[0K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J
+  [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m395[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.31.116.34:[1m5000[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m2:38:15 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Cannot apply unknown utility class `font-heading`
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36m/home/runner/workspace/client/src/index.css[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:38:18 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot apply unknown utility class `font-heading`[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36m/home/runner/workspace/client/src/index.css[39m
+      at onInvalidCandidate (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:1511)
+      at Ce (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652)
+      at file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+      at br (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+      at I (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+      at Ae (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+      at Wi (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+      at async Za (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:631)
+      at async rf (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:1406)
+      at async lu (file:///home/runner/workspace/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)
+      at async F.generate (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:4349)
+      at async TransformPluginContext.handler (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:2540)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:24542:20)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:38:19 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot apply unknown utility class `font-heading`[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36m/home/runner/workspace/client/src/index.css[39m
+      at onInvalidCandidate (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:1511)
+      at Ce (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652)
+      at file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+      at br (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+      at I (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+      at Ae (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+      at Wi (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+      at async Za (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:631)
+      at async rf (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:1406)
+      at async lu (file:///home/runner/workspace/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)
+      at async F.generate (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:4349)
+      at async TransformPluginContext.handler (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:2540)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:24542:20) [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:39:26 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot apply unknown utility class `font-heading`[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36m/home/runner/workspace/client/src/index.css[39m
+      at onInvalidCandidate (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:1511)
+      at Ce (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652)
+      at file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+      at br (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+      at I (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+      at Ae (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+      at Wi (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+      at async Za (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:631)
+      at async rf (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:1406)
+      at async lu (file:///home/runner/workspace/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)
+      at async F.generate (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:4349)
+      at async TransformPluginContext.handler (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:2540)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:24542:20) [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:40:19 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot apply unknown utility class `font-heading`[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36m/home/runner/workspace/client/src/index.css[39m
+      at onInvalidCandidate (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:1511)
+      at Ce (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652)
+      at file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+      at br (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+      at I (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+      at Ae (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+      at Wi (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+      at async Za (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:631)
+      at async rf (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:1406)
+      at async lu (file:///home/runner/workspace/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)
+      at async F.generate (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:4349)
+      at async TransformPluginContext.handler (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:2540)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:24542:20) [33m(x4)[39m
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773067404472,"name":"Error","message":"Cannot read properties of undefined (reading 'frame')","stack":"    at new ErrorOverlay (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/@vite/client:679:24)\n    at bt (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:134:2678)\n    at z (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:135:1405)\n    at Gt (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:138:1092)\n    at async Vt (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:142:894)\n    at async Ce (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:142:1212)\n    at async xe (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:142:3276)\n    at async HTMLDocument.handleClick (https://5e6ff5cc-992b-4e5c-85c1-423add62d6e0-00-7ksynj1t9rkl.spock.replit.dev/:142:10277)"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:43:39 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot apply unknown utility class `font-heading`[39m
+  Plugin: [35m@tailwindcss/vite:generate:serve[39m
+  File: [36m/home/runner/workspace/client/src/index.css[39m
+      at onInvalidCandidate (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:1511)
+      at Ce (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652)
+      at file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+      at br (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+      at I (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+      at Ae (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+      at Wi (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+      at async Za (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:631)
+      at async rf (file:///home/runner/workspace/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:1406)
+      at async lu (file:///home/runner/workspace/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)
+      at async F.generate (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:4349)
+      at async TransformPluginContext.handler (file:///home/runner/workspace/node_modules/@tailwindcss/vite/dist/index.mjs:1:2540)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///home/runner/workspace/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773067899596,"name":"Error","message":"Zap is not defined","stack":"    at Admin /home/runner/workspace/client/src/pages/Admin.tsx:77:22\n\n\n\n\n\n\n\n\n","loc":{"line":77,"column":22,"file":"/home/runner/workspace/client/src/pages/Admin.tsx"},"frame":"75 |                  <CardHeader className=\"pb-2\">\n76 |                    <CardTitle className=\"text-sm font-medium text-muted-foreground flex items-center\">\n77 |                      <Zap className=\"mr-2 h-4 w-4 text-amber-500\" /> Avg Response Time\n   |                       ^\n78 |                    </CardTitle>\n79 |                  </CardHeader>"}
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773067931357,"name":"Error","message":"Card is not defined","stack":"    at Chat /home/runner/workspace/client/src/pages/Chat.tsx:128:14\n\n\n\n\n\n\n\n\n","loc":{"line":128,"column":14,"file":"/home/runner/workspace/client/src/pages/Chat.tsx"},"frame":"126|            \n127|            <TabsContent value=\"tools\" className=\"flex-1 p-4 m-0 space-y-4\">\n128|              <Card className=\"shadow-sm border-primary/20 bg-primary/5 cursor-pointer hover:bg-primary/10 transition-colors\" onClick={() => insertPrompt(\"Generate a summary of Chapter 6: Life Processes\")}>\n   |               ^\n129|                <CardContent className=\"p-4 flex gap-3\">\n130|                  <FileText className=\"h-5 w-5 text-primary shrink-0\" />"}
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773067956137,"name":"Error","message":"Card is not defined","stack":"    at Chat /home/runner/workspace/client/src/pages/Chat.tsx:128:14\n\n\n\n\n\n\n\n\n","loc":{"line":128,"column":14,"file":"/home/runner/workspace/client/src/pages/Chat.tsx"},"frame":"126|            \n127|            <TabsContent value=\"tools\" className=\"flex-1 p-4 m-0 space-y-4\">\n128|              <Card className=\"shadow-sm border-primary/20 bg-primary/5 cursor-pointer hover:bg-primary/10 transition-colors\" onClick={() => insertPrompt(\"Generate a summary of Chapter 6: Life Processes\")}>\n   |               ^\n129|                <CardContent className=\"p-4 flex gap-3\">\n130|                  <FileText className=\"h-5 w-5 text-primary shrink-0\" />"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:54:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Chat.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:54:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Chat.tsx, /src/index.css[22m [33m(x2)[39m
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773068069238,"name":"Error","message":"Card is not defined","stack":"    at Chat /home/runner/workspace/client/src/pages/Chat.tsx:128:12\n\n\n\n\n\n\n\n\n","loc":{"line":128,"column":12,"file":"/home/runner/workspace/client/src/pages/Chat.tsx"},"frame":"126|            </TabsContent>\n127|            \n128|            <TabsContent value=\"tools\" className=\"flex-1 p-4 m-0 space-y-4\">\n   |             ^\n129|              <Card className=\"shadow-sm border-primary/20 bg-primary/5 cursor-pointer hover:bg-primary/10 transition-colors\" onClick={() => insertPrompt(\"Generate a summary of Chapter 6: Life Processes\")}>\n130|                <CardContent className=\"p-4 flex gap-3\">"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:54:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Chat.tsx, /src/index.css[22m
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773068098584,"name":"Error","message":"Zap is not defined","stack":"    at Admin /home/runner/workspace/client/src/pages/Admin.tsx:77:22\n\n\n\n\n\n\n\n\n","loc":{"line":77,"column":22,"file":"/home/runner/workspace/client/src/pages/Admin.tsx"},"frame":"75 |                  <CardHeader className=\"pb-2\">\n76 |                    <CardTitle className=\"text-sm font-medium text-muted-foreground flex items-center\">\n77 |                      <Zap className=\"mr-2 h-4 w-4 text-amber-500\" /> Avg Response Time\n   |                       ^\n78 |                    </CardTitle>\n79 |                  </CardHeader>"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:55:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Admin.tsx, /src/index.css[22m
+[RUNTIME_ERROR]{"type":"runtime-error","timestamp":1773068157888,"name":"Error","message":"Zap is not defined","stack":"    at Admin /home/runner/workspace/client/src/pages/Admin.tsx:78:22\n\n\n\n\n\n\n\n\n","loc":{"line":78,"column":22,"file":"/home/runner/workspace/client/src/pages/Admin.tsx"},"frame":"76 |                  <CardHeader className=\"pb-2\">\n77 |                    <CardTitle className=\"text-sm font-medium text-muted-foreground flex items-center\">\n78 |                      <Zap className=\"mr-2 h-4 w-4 text-amber-500\" /> Avg Response Time\n   |                       ^\n79 |                    </CardTitle>\n80 |                  </CardHeader>"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:55:58 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Admin.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:56:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Admin.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:00:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Admin.tsx, /src/index.css[22m [33m(x3)[39m
